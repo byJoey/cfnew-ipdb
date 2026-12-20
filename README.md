@@ -100,4 +100,4 @@ python3 gen_db.py /path/to/output
 
 ## License
 
-MIT
+[MIT + NO CLAUDE (MITNC-1.0)](LICENSE): MIT-style permissive terms for everyone except Anthropic, PBC.
